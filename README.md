@@ -11,6 +11,7 @@ retention) is the ingredient missing from generative / supervised-learning AI.
 
 | File | Description |
 | --- | --- |
+| [`transcript.md`](transcript.md) | **Formatted reading version** — section headings & paragraphs |
 | [`transcript.txt`](transcript.txt) | Clean plain-text transcript (~2,200 words) |
 | [`transcript_timestamped.txt`](transcript_timestamped.txt) | Same transcript with `[mm:ss]` timestamps |
 
